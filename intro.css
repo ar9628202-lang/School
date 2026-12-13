@@ -740,10 +740,20 @@ footer {
 
 @media (max-width: 768px) {
 
-    .navbar {
-        flex-wrap: wrap;
-        padding: 15px;
-    }
+        .navbar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 15px;
+    position: relative;
+}
+
+.menu-btn {
+    display: block;
+    margin-left: auto;
+    margin-right: 0;
+}
+   
 
     .hero {
         padding: 60px 15px;
